@@ -18,7 +18,7 @@
     "uglify-js": "^3.19.3"
   },
   "devDependencies": {
-    "@meteorjs/rspack": "^3.0.0",
+    "@meteorjs/rspack": "^3.1.0-beta.0",
     "@playwright/test": "^1.65.0",
     "@rsdoctor/rspack-plugin": "^1.6.4",
     "@rspack/cli": "^2.2.7",

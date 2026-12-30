@@ -1,17 +1,17 @@
 # Meteor packages used by this project
 meteor-base@1.5.2
 mobile-experience@1.1.2
-mongo@2.6.3
+mongo@2.7.0-beta365.0
 blaze-html-templates
 jquery
 reactive-var@1.0.13
 tracker@1.3.5
 
-standard-minifier-css@1.10.2
-standard-minifier-js@3.3.1
+standard-minifier-css@1.11.0-beta365.0
+standard-minifier-js@3.3.2-beta365.0
 es5-shim@4.8.1
-ecmascript@0.19.3
-typescript@5.11.2
+ecmascript@0.19.4-beta365.0
+typescript@5.11.3-beta365.0
 shell-server@0.7.2
 hot-module-replacement@0.6.1
 blaze-hot
@@ -20,16 +20,17 @@ blaze-hot
 ostrio:flow-router-extra
 
 # Auth & Roles
-accounts-password@3.3.5
+accounts-password@3.4.0-beta365.0
 roles@1.1.1
 
 # Email
-email@3.2.1
-dupontbertrand:mail-preview
+# Remove the override once mail-preview supports Email 4.
+email@4.0.0-beta365.0!
+dupontbertrand:mail-preview@1.2.1
 
 # Testing
 meteortesting:mocha
 communitypackages:publication-collector@2.0.0-rc.1
 
 # Bundler
-rspack@1.4.0
+rspack@1.5.0-beta365.0

@@ -1,6 +1,6 @@
 # Meteor Blog
 
-A mini blog example app running on Meteor 3.6.4 with built-in roles & permissions, MJML email templates, and dev-mode mail preview.
+A mini blog example app running on Meteor 3.6.5-beta.0 with built-in roles & permissions, MJML email templates, and dev-mode mail preview.
 
 **Live demo:** https://example-simple-blog.sandbox.galaxycloud.app
 
@@ -52,7 +52,7 @@ Roles form a hierarchy: **admin > moderator > editor > viewer**. Each role inher
 
 ## Stack
 
-- Meteor 3.6.4 / Blaze
+- Meteor 3.6.5-beta.0 / Blaze
 - Bootstrap 5
 - MJML (email templates)
 - Rspack 2 with `@meteorjs/rspack` 3
@@ -81,6 +81,8 @@ They start a development app on port 3100 and use the seeded test accounts.
 Run them against a local development database. Set `E2E_PORT` to use another port.
 
 ## Mail Preview
+
+This beta uses Email 4. The preview package still declares Email 3, so `.meteor/packages` temporarily overrides that constraint. Remove the trailing `!` once the preview package supports Email 4.
 
 All emails sent in dev mode are captured and viewable at:
 
